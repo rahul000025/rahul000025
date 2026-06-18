@@ -20,11 +20,25 @@
 ---
 
 ## 🛠️ Tech Stack
-- 💻 Languages: C, JavaScript, Python  
-- 🌐 Web: HTML, CSS, React  
-- 🗄️ Database: MongoDB  
+-## 🛠️ Tech Stack
 
----
+### Languages
+C | C++ | Java | JavaScript | Python | SQL
+
+### Frontend
+HTML5 | CSS3 | React.js | Bootstrap | Tailwind CSS
+
+### Backend
+Node.js | Express.js
+
+### Database
+MongoDB | MySQL
+
+### Tools
+Git | GitHub | VS Code | Postman | Vercel | Netlify
+
+### AI/ML
+NumPy | Pandas | Scikit-Learn | Machine Learning | Generative AI
 
 ## 📊 GitHub Stats
 ![Rahul's GitHub stats](https://github-readme-stats.vercel.app/api?username=rahul000025&show_icons=true)
